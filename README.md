@@ -1,5 +1,7 @@
 # AgentRack
 
+[![A compute tray extends from a dark rack along phosphor-green rails.](media/agentrack-cover.webp)](https://agentrack.work/)
+
 AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU and GPU capacity or offer iOS Simulator builds on Apple Silicon. Buyers can book available listings directly or delegate bookings to an agent within a spending limit. Jobs are paid in USDG through escrow.
 
 - [Official website](https://agentrack.work/)
@@ -14,6 +16,13 @@ AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU an
 | [Booking a job](BOOKING.md) | Connect a wallet, choose a workload, and review the result. |
 | [Listing hardware](PROVIDERS.md) | Set up a CPU, NVIDIA GPU, or Apple Silicon provider. |
 | [Payments and RACK](PAYMENTS.md) | Understand USDG escrow, refunds, disputes, and holder access. |
+
+<details>
+<summary>Watch the booking lifecycle</summary>
+
+![Animation of a USDG payment moving through reservation, escrow, and settlement after delivery.](media/payment-route.gif)
+
+</details>
 
 ## On-chain deployment
 

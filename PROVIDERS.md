@@ -2,6 +2,8 @@
 
 Open [Providers](https://agentrack.work/market?view=providers) and download the **Provider Worker**. Use a dedicated provider wallet funded with ETH on Robinhood Chain for registration and job transactions. The same wallet receives USDG payouts.
 
+![Forest-green technical illustration of a rack server and a compact desktop on a provider's workbench.](media/provider-workbench.webp)
+
 ## CPU or NVIDIA GPU
 
 Install Node.js 22 or newer and a local Docker Engine. NVIDIA hosts need Linux x86-64, a compatible driver, and the NVIDIA Container Toolkit. From the extracted provider package:

@@ -4,6 +4,8 @@
 
 AgentRack uses [canonical USDG](https://docs.robinhood.com/chain/contracts/) on Robinhood Chain. A confirmed booking holds the quoted amount in [AgentRack escrow](https://robinhoodchain.blockscout.com/address/0x01f1AD1C0c8292c1585fC62965c7574F635609Cd). The quote includes the 2.5% marketplace fee. Robinhood Chain charges network fees in ETH. [Wallet and network details](https://docs.robinhood.com/chain/add-network-to-wallet/)
 
+![Animation of a USDG payment moving through reservation, escrow, and settlement after delivery.](media/payment-route.gif)
+
 | Job state | What you can do |
 | --- | --- |
 | Queued | Cancel from **My Jobs** before the provider accepts the job to recover the escrowed USDG. |

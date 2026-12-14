@@ -11,3 +11,5 @@ Listings become available as providers connect and publish capacity. An empty ca
 ## Delegate a booking
 
 Open [Agents](https://agentrack.work/market?view=agents) and set the agent wallet, total budget, cap per job, and expiration. Direct and delegated jobs share the buyer wallet's active job limit. Use the same screen to revoke the agent's permission for future bookings.
+
+![A signal travels through the three limits of an agent booking permission: total budget, per-job cap, and expiration.](media/permission-route.gif)
