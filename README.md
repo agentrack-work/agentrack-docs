@@ -7,6 +7,14 @@ AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU an
 - [Provider setup](https://agentrack.work/market?view=providers)
 - [Project updates](https://x.com/AgentRack_work)
 
+## Guides
+
+| Guide | What it covers |
+| --- | --- |
+| [Booking a job](BOOKING.md) | Connect a wallet, choose a workload, and review the result. |
+| [Listing hardware](PROVIDERS.md) | Set up a CPU, NVIDIA GPU, or Apple Silicon provider. |
+| [Payments and RACK](PAYMENTS.md) | Understand USDG escrow, refunds, disputes, and holder access. |
+
 ## On-chain deployment
 
 | Contract | Robinhood Chain (4663) |
