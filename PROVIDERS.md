@@ -10,13 +10,14 @@ Install Node.js 22 or newer and a local Docker Engine. NVIDIA hosts need Linux x
 
 ```sh
 npm ci
+mkdir -p .agentrack
 curl --fail --silent --show-error https://agentrack.work/api/deployment -o .agentrack/provider-deployment.json
-cp -n .agentrack/provider.env.example .agentrack/provider.env
+(umask 077 && touch .agentrack/provider.env)
 chmod 600 .agentrack/provider.env
 npm run provider -- cpu --check
 ```
 
-Set the region, hourly rate in USDG, and provider wallet key locally in `.agentrack/provider.env`. Run `npm run provider -- cpu` to list a CPU. On an NVIDIA host, use `npm run provider -- cuda --check` and `npm run provider -- cuda`.
+Use the configuration fields in the package README to set the deployment path, results URL, region, hourly rate in USDG, and provider wallet key in your local `.agentrack/provider.env`. Run `npm run provider -- cpu` to list a CPU. On an NVIDIA host, use `npm run provider -- cuda --check` and `npm run provider -- cuda`.
 
 Keep the worker running while the listing accepts bookings. Press **Ctrl+C** to pause it. If the worker disconnects, the listing's lease expires within three minutes of its last successful renewal. Save the printed listing ID as `WORKER_LISTING` in the local configuration to reuse that listing.
 

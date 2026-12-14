@@ -1,0 +1,13 @@
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.agentrack/
+.npmrc
+.DS_Store
+._*
+*.key
+*.pem
+*.p12
+*.pfx
