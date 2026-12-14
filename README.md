@@ -1,0 +1,17 @@
+# AgentRack
+
+AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU and GPU capacity or offer iOS Simulator builds on Apple Silicon. Buyers can book available listings directly or delegate bookings to an agent within a spending limit. Jobs are paid in USDG through escrow.
+
+- [Official website](https://agentrack.work/)
+- [Compute marketplace](https://agentrack.work/market)
+- [Provider setup](https://agentrack.work/market?view=providers)
+- [Project updates](https://x.com/AgentRack_work)
+
+## On-chain deployment
+
+| Contract | Robinhood Chain (4663) |
+| --- | --- |
+| RACK token | [`0x211a574ea865356938c43ccdaacafbc197bb8e5a`](https://robinhoodchain.blockscout.com/token/0x211a574ea865356938c43ccdaacafbc197bb8e5a) |
+| AgentRack escrow | [`0x01f1AD1C0c8292c1585fC62965c7574F635609Cd`](https://robinhoodchain.blockscout.com/address/0x01f1AD1C0c8292c1585fC62965c7574F635609Cd) |
+
+The [RACK page](https://agentrack.work/#rack-token) explains holder access. The marketplace shows the current minimum balance and available listings.
