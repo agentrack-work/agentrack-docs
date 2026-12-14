@@ -8,6 +8,7 @@ AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU an
 - [Compute marketplace](https://agentrack.work/market)
 - [Provider setup](https://agentrack.work/market?view=providers)
 - [Project updates](https://x.com/AgentRack_work)
+- [Changelog](CHANGELOG.md)
 
 ## Guides
 
