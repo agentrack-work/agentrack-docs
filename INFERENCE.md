@@ -34,7 +34,7 @@ Download the [gateway and installation instructions](https://agentrack.work/infe
 
 The standalone gateway listens at `http://127.0.0.1:8787` and requires a local bearer credential. Keep the port private. Set your agent to the intended model and disable automatic retries, prompt logging and fallback providers.
 
-## Direct inference in gateway 1.5.0
+## Direct inference in gateway 1.5.1
 
 The [downloadable gateway](https://agentrack.work/downloads/agentrack-inference.tar.gz) supports the direct routes below. Browser chat offers on-device and verified remote modes. Check the release version and checksum before installing. Follow the included guide for setup and access management.
 
@@ -47,7 +47,7 @@ The [downloadable gateway](https://agentrack.work/downloads/agentrack-inference.
 
 On a Mac, keep at least 4 GiB plus the model size free on both the startup and temporary disks. Separate volumes may need extra space for a copy. Run the included diagnostic before starting.
 
-Check the gateway download against SHA-256 `94f35f827bce263f355ac6cfff5757c0d262f789778f78405649c8292564e16e`. Install a trusted Ollama text model separately. Use a supported stable Node.js release. We tested 24.24.0. Disable Node debug logging. Run these commands in the extracted gateway folder.
+Check the gateway download against SHA-256 `67347095c3e1b39308eee42a98e0b7ed965bee14ef31d935078e8ae5e0cf74af`. Install a trusted Ollama text model separately. Use a supported stable Node.js release. We tested 24.24.0. Disable Node debug logging. Run these commands in the extracted gateway folder.
 
 This example pins the [Qwen2.5 1.5B release](https://ollama.com/library/qwen2.5:1.5b) tested with this gateway. If needed, run `ollama pull qwen2.5:1.5b` first. This optional model download contacts the registry and uses about 986 MB. The model can make mistakes, including arithmetic and event ordering. For a different model, change both the tag and the independently verified 64-character lowercase SHA-256. If the registry tag changes, setup stops. Review the new release before accepting a different digest.
 

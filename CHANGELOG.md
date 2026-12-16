@@ -2,6 +2,11 @@
 
 Public changes to AgentRack inference, marketplace, contracts and documentation.
 
+## December 16, 2026 · Gateway 1.5.1
+
+- **Connection checks** now show the model an example of the expected answer. This fixes false failures when small models added an explanation to the test code. Each check still requires the exact fresh code in a single response.
+- Existing Mac profiles continue to work. The check uses synthetic text. Owner-managed Macs still require trust in the administrator. Independent Confidential access remains closed.
+
 ## December 16, 2026 · Gateway 1.5.0
 
 - **Mac setup** verifies a reviewed model tag, manifest SHA-256, storage and layer contents before creating a profile. Existing profiles remain usable.
