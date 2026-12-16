@@ -2,9 +2,15 @@
 
 [![A compute tray extends from a dark rack along phosphor-green rails.](media/agentrack-cover.webp)](https://agentrack.work/)
 
-AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU and GPU capacity or offer iOS Simulator builds on Apple Silicon. Buyers can book available listings directly or delegate bookings to an agent within a spending limit. Jobs are paid in USDG through escrow.
+**Your agents. Your data. Private compute.**
+
+Run a text model on your device or use a verified remote router with your own Tinfoil account. Connect an agent through a local API with an explicit processing policy.
+
+The compute marketplace on Robinhood Chain supports CPU and GPU benchmarks and iOS Simulator builds on Apple Silicon. Buyers can book available listings directly or delegate bookings within a spending limit. Marketplace jobs use USDG escrow.
 
 - [Official website](https://agentrack.work/)
+- [Private chat](https://agentrack.work/chat)
+- [Agent API and privacy guide](https://agentrack.work/inference)
 - [Compute marketplace](https://agentrack.work/market)
 - [Provider setup](https://agentrack.work/market?view=providers)
 - [Project updates](https://x.com/AgentRack_work)
@@ -14,6 +20,7 @@ AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU an
 
 | Guide | What it covers |
 | --- | --- |
+| [Private inference](INFERENCE.md) | Run a local model, verify remote processing, and connect an agent. |
 | [Booking a job](BOOKING.md) | Connect a wallet, choose a workload, and review the result. |
 | [Listing hardware](PROVIDERS.md) | Set up a CPU, NVIDIA GPU, or Apple Silicon provider. |
 | [Payments and RACK](PAYMENTS.md) | Understand USDG escrow, refunds, disputes, and holder access. |
@@ -25,7 +32,7 @@ AgentRack is a compute marketplace on Robinhood Chain. Providers can list CPU an
 
 </details>
 
-## On-chain deployment
+## Marketplace contracts
 
 | Contract | Robinhood Chain (4663) |
 | --- | --- |

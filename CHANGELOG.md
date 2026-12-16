@@ -1,6 +1,12 @@
 # Changelog
 
-Public changes to the AgentRack marketplace, contracts, and documentation.
+Public changes to AgentRack inference, marketplace, contracts and documentation.
+
+## December 15, 2026
+
+- **[Private Chat](https://agentrack.work/chat)** runs a small text model in the browser. A separate mode verifies a pinned Tinfoil router before sending encrypted messages with the customer’s own API key. Changing modes clears the conversation.
+- **[Agent API](https://agentrack.work/inference)** provides a downloadable gateway with authenticated, OpenAI-compatible text completions on the agent’s computer. It supports JSON and streaming. Local and verified modes use separate model IDs.
+- **[Privacy guide](INFERENCE.md)** documents model downloads, verification, billing and limits. USDG escrow and RACK benefits continue to apply to marketplace bookings.
 
 ## December 14, 2026
 
