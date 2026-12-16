@@ -4,7 +4,7 @@
 
 **Your agents. Your data. Private compute.**
 
-Run a text model on your device or use a verified remote router with your own Tinfoil account. Connect an agent through a local API with an explicit processing policy.
+Run a text model on your device or use a verified remote router with your own Tinfoil account. Connect an agent through a local API with an explicit processing policy. The [Mac Chat release guide](INFERENCE.md#mac-chat-and-api) covers personal models and encrypted conversation backups.
 
 The compute marketplace on Robinhood Chain supports CPU and GPU benchmarks and iOS Simulator builds on Apple Silicon. Buyers can book available listings directly or delegate bookings within a spending limit. Marketplace jobs use USDG escrow.
 

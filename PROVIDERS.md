@@ -2,6 +2,10 @@
 
 Open [Providers](https://agentrack.work/market?view=providers) and download the **Provider Worker**. Use a dedicated provider wallet funded with ETH on Robinhood Chain for registration and job transactions. The same wallet receives USDG payouts.
 
+The wallet address, funding history, hardware label, region and price are publicly visible. Avoid personal names, email addresses and hostnames in listing fields. Keep credentials on the provider machine.
+
+The [community worker package](https://agentrack.work/downloads/agentrack-provider.tar.gz) includes local CPU, NVIDIA and Apple Silicon build runners. Its SHA-256 is `dca7c0399360a528992096839a457c2cae8a548478dc8d3dd6fe1ca44f8189e0`. Verify that your download matches this SHA-256 before installing.
+
 ![Forest-green technical illustration of a rack server and a compact desktop on a provider's workbench.](media/provider-workbench.webp)
 
 ## CPU or NVIDIA GPU
@@ -12,12 +16,10 @@ Install Node.js 22 or newer and a local Docker Engine. NVIDIA hosts need Linux x
 npm ci
 mkdir -p .agentrack
 curl --fail --silent --show-error https://agentrack.work/api/deployment -o .agentrack/provider-deployment.json
-(umask 077 && touch .agentrack/provider.env)
-chmod 600 .agentrack/provider.env
 npm run provider -- cpu --check
 ```
 
-Use the configuration fields in the package README to set the deployment path, results URL, region, hourly rate in USDG, and provider wallet key in your local `.agentrack/provider.env`. Run `npm run provider -- cpu` to list a CPU. On an NVIDIA host, use `npm run provider -- cuda --check` and `npm run provider -- cuda`.
+Follow the package README to create the owner-only configuration file. Set the deployment path, results URL, region, hourly rate in USDG and provider wallet key locally. Run `npm run provider -- cpu` to list a CPU. On an NVIDIA host, use `npm run provider -- cuda --check` and `npm run provider -- cuda`.
 
 Keep the worker running while the listing accepts bookings. Press **Ctrl+C** to pause it. If the worker disconnects, the listing's lease expires within three minutes of its last successful renewal. Save the printed listing ID as `WORKER_LISTING` in the local configuration to reuse that listing.
 

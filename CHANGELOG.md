@@ -2,6 +2,20 @@
 
 Public changes to AgentRack inference, marketplace, contracts and documentation.
 
+## December 16, 2026 · Gateway 1.5.0
+
+- **Mac setup** verifies a reviewed model tag, manifest SHA-256, storage and layer contents before creating a profile. Existing profiles remain usable.
+- **Local agent requests** accept non-streaming JSON on standard input, verify the model and share the Mac app’s request limit. A private socket keeps the local credential out of command arguments.
+- **Local completions** request direct answers to preserve the reply budget on models that support thinking controls.
+- **Model checks** list cached models with storage estimates. Eight synthetic requests measure task accuracy and response times before an optional, confirmed model switch. Existing model policies require review after a switch.
+- **Session controls** let you end Mac Chat without disconnecting your agents. The Mac checks an agent’s access again before releasing a reply. Revoke its SSH access separately.
+- **Provider download** includes the community CPU, NVIDIA and iOS runners. A new release check rejects private operator configuration and personal archive metadata.
+- **Mac Chat** runs a local conversation with your installed model and supports optional encrypted backups. The launcher includes a read-only diagnostic command and stops the runtime if disk space drops below 2.5 GiB.
+- **Agent API** supports validated JSON objects and strict flat schemas on direct routes. Incomplete structured responses fail before delivery.
+- **Your Mac** adds an operator-controlled node, per-agent keys and an authenticated, encrypted request path. The Mac administrator remains trusted.
+- **AgentRack Confidential** adds direct discovery of customer-approved CPU nodes and verification of AMD SEV-SNP evidence before sending a prompt. No production image or public node has qualified.
+- The gateway can install without the optional Tinfoil SDK. Verified remote browser chat still uses Tinfoil. Native inference billing remains disabled. [Processing boundaries](INFERENCE.md#direct-inference-in-gateway-150)
+
 ## December 15, 2026
 
 - **[Private Chat](https://agentrack.work/chat)** runs a small text model in the browser. A separate mode verifies a pinned Tinfoil router before sending encrypted messages with the customer’s own API key. Changing modes clears the conversation.
