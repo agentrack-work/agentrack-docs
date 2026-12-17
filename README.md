@@ -10,6 +10,7 @@ The compute marketplace on Robinhood Chain supports CPU and GPU benchmarks and i
 
 - [Official website](https://agentrack.work/)
 - [Private chat](https://agentrack.work/chat)
+- [Blind Batch](https://agentrack.work/batch) · Fill up to 100 private messages from one template.
 - [Agent API and privacy guide](https://agentrack.work/inference)
 - [Compute marketplace](https://agentrack.work/market)
 - [Provider setup](https://agentrack.work/market?view=providers)

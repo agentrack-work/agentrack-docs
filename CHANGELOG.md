@@ -2,6 +2,12 @@
 
 Public changes to AgentRack inference, marketplace, contracts and documentation.
 
+## December 17, 2026 · Blind Batch
+
+- [Blind Batch](https://agentrack.work/batch) lets you lock a template before adding private rows. The browser can fill up to 100 messages without another model request.
+- Start with a GPU reservation, iOS build, agent report or custom message. Preview the model input, edit the template and verify its fields.
+- [Save a reusable offline kit](INFERENCE.md#blind-batch) or export filled messages as text or JSON. No messages are sent automatically.
+
 ## December 16, 2026 · Gateway 1.5.1
 
 - **Connection checks** now show the model an example of the expected answer. This fixes false failures when small models added an explanation to the test code. Each check still requires the exact fresh code in a single response.

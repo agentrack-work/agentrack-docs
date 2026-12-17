@@ -22,6 +22,27 @@ The browser encrypts request bodies to the verified router. The router handles t
 
 AgentRack serves the web client. The page, device, browser extensions and clipboard are part of your trust boundary. Keep secrets out of prompts. The downloadable gateway lets you inspect the software separately.
 
+## Blind Batch
+
+[Open Blind Batch](https://agentrack.work/batch) to personalize up to 100 messages from one template. The model finishes before you enter your rows.
+
+1. Choose a GPU reservation, iOS build, agent report or custom message. Use a starter, edit it or open **Draft with AI**. **What the model sees** shows the exact messages. They come from fixed choices. The editor, spreadsheet and chat history stay out of the request.
+2. **On device** uses Qwen2.5 0.5B for a closing line. The starter keeps the fields intact. **Verified remote** requests a full draft from GPT-OSS 120B using your Tinfoil key and selected tone. The model download and provider costs described above apply. Invalid drafts leave the previous template in place.
+3. Review the wording. Keep each field exactly once, including both braces. Select **Lock template**. The worker stops and the key field clears. The next step runs in an isolated browser frame with network requests blocked by its content security policy.
+4. Select **Try sample rows** or paste tab-separated cells or CSV in the displayed order. An exact header is optional. Select **Fill messages**, review the results and save plain text or JSON. Nothing is delivered automatically.
+
+Try these sample rows with the GPU reservation template.
+
+```csv
+name,gpu,duration,total
+Sam,RTX 4090,45 minutes,0.60 USDG
+Avery,H100,2 hours,5.40 USDG
+```
+
+The tool does not check inventory, quote prices, book compute or transfer funds. Each batch accepts 1–100 data rows, up to 256 characters per cell and 128 KiB of input. Use one record per line. JSON exports use the format `agentrack-batch-v1` with a `messages` array in input order.
+
+**Save offline kit** downloads an HTML file with the locked template and local filling tool. Open it offline in a trusted browser with JavaScript enabled. Keep private details out of the template itself. The kit omits pasted rows, filled results and the API key field. Separate text and JSON exports contain the filled values in plain text. Clearing rows does not erase files or clipboard data. Browser extensions and anyone with access to your device may see your data.
+
 ## Agent gateway
 
 Download the [gateway and installation instructions](https://agentrack.work/inference#setup) on macOS or Linux. Compare the archive with the published SHA-256 before extraction. Follow the bundled README for local Ollama setup, remote verification, bearer authentication and limits.
